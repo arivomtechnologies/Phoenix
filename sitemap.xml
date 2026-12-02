@@ -51,4 +51,12 @@
     <priority>0.8</priority>
   </url>
 
+  <!-- Brand Peoples Privacy Policy -->
+  <url>
+    <loc>https://phoenixprintsolution.com/brand/privacy-policy</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
 </urlset>
