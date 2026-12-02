@@ -203,7 +203,7 @@ import { FormsModule } from '@angular/forms';
           <p>&copy; {{ currentYear }} Phoenix Labels, Stickers &amp; Printing. All Rights Reserved. Tiruppur, India.</p>
 
           <div class="flex items-center gap-6 text-slate-400">
-            <a routerLink="/" class="hover:text-slate-200 transition">Privacy Policy</a>
+            <a routerLink="/brand/privacy-policy" class="hover:text-slate-200 transition">Privacy Policy</a>
             <a routerLink="/" class="hover:text-slate-200 transition">Terms of Supply</a>
             <a routerLink="/quality" class="hover:text-slate-200 transition">OEKO-TEX Compliance</a>
           </div>
